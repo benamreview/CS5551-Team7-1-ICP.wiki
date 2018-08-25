@@ -32,3 +32,4 @@ These are the softwares required for the 5551 Course - Advanced Software Enginee
 
 ![NodeandNPM](https://github.com/benamreview/CS5551-Team7-1-ICP/blob/master/NPM.PNG?raw=true)
 
+My Partner's Wiki: https://github.com/rishitha20/c5555_ICP_1/wiki/ICP1
