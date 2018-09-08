@@ -15,6 +15,7 @@ Team Details:
 
 
 **## Screenshots:**
+
 Home Screen:
 ![](https://github.com/benamreview/CS5551-Team7-1-ICP/blob/master/ICP-3/Capture.PNG)
 Search Bar:
@@ -31,15 +32,15 @@ For the first API, it is important to note that it returns the JSON format, whic
 
 For the second API, we need to create an additional audio element <audio></audio> to play the file. The URL used to call the API acts as the primary source for the file, however it cannot be alone as a supported element is needed. However, the source can vary based on the user input; therefore, it is best to make it {{audiosrc}} as well because it is highly subject to change based upon a new search. A notable thing with html audio element is that it will need to be loaded, or reloaded, every single time a new source is added. In other words, it needs the load() method before the play() method. Otherwise, the first source will be played all the time if the load() function is not place beforehand. The audio will be contained and played within the child controller, named newController, for the independent and more organized development approach and possible scaling in the future. 
 
-The child controller of the application is declared. This is created for improved separation of concern. This child controller will handle audio API
+_The child controller of the application is declared. This is created for improved separation of concern. This child controller will handle audio API_
 ![](https://github.com/benamreview/CS5551-Team7-1-ICP/blob/master/ICP-3/Capture4.PNG)
-lookupFood() function which calls the Nutritionix API and extracts information from the JSON output
+_lookupFood() function which calls the Nutritionix API and extracts information from the JSON output_
 ![](https://github.com/benamreview/CS5551-Team7-1-ICP/blob/master/ICP-3/Capture5.PNG)
-The inside (definition) of the child method. It has a wrapper function and the primary function that does the audio play and loading.
+_The inside (definition) of the child method. It has a wrapper function and the primary function that does the audio play and loading._
 ![](https://github.com/benamreview/CS5551-Team7-1-ICP/blob/master/ICP-3/Capture6.PNG)
-Display of variables in the HTML file. One for calories and one for serving size in grams
+_Display of variables in the HTML file. One for calories and one for serving size in grams_
 ![](https://github.com/benamreview/CS5551-Team7-1-ICP/blob/master/ICP-3/Capture7.PNG)
-This makes sure that every time the button is clicked, the lookupFood() method defined within the home.js homeController is invoked and executed.
+_This makes sure that every time the button is clicked, the lookupFood() method defined within the home.js homeController is invoked and executed._
 ![](https://github.com/benamreview/CS5551-Team7-1-ICP/blob/master/ICP-3/Capture8.PNG)
 
 
