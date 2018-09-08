@@ -1,6 +1,7 @@
 Team Details:
 
 **Name: Duy Hoang Ho Class ID: 16**
+
 **Partner Name: Rishita Chowdary Bobba Class ID: 4**
 ## **Objective:**
 
@@ -23,7 +24,8 @@ Food Stats Report with Calories and Serving Size in Grams (Whole Chicken):
 Food Stats Report with Calories and Serving Size in Grams (Fried Rice):
 ![](https://github.com/benamreview/CS5551-Team7-1-ICP/blob/master/ICP-3/Capture3.PNG)
 
-## **Code Explanation:** In a nutshell, the main logic of this mashup application is to retrieve information from the Nutritionix API and retrieve an audio file from IBM Watson's Text-to-Speech API using 1 input keywords from the user. Therefore, there are two main URLs, provided in the ICP sheet. The main files to be modified are home.js and home.html where one determines behavior and the other determines the display layout of the webpage. 
+## **Code Explanation:** 
+In a nutshell, the main logic of this mashup application is to retrieve information from the Nutritionix API and retrieve an audio file from IBM Watson's Text-to-Speech API using 1 input keywords from the user. Therefore, there are two main URLs, provided in the ICP sheet. The main files to be modified are home.js and home.html where one determines behavior and the other determines the display layout of the webpage. 
 
 For the first API, it is important to note that it returns the JSON format, which needs extracting and processing from the controller. This process is taken care of in the lookupFood() function of the homeController, which stores data from API in a variable named data1 and use it as an array for easy indexing and information retrieval. Two main variables to take away from this is calories and nf_serving_weight_grams from the API call. They are stored in {{calories}} and {{serving}} variables to display in home.html file. 
 
