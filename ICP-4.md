@@ -36,7 +36,9 @@ Therefore, with the format to call the API, users can program their application 
 - sourceText: main text from user, in forms of words, sentences, or even paragraphs.
 
 Arrays also really help construct the logic of the application as it stores the indices for fast and instant accessing of variables once we know the exact index id.
+
 RelativeLayout plays the role of easier position of contents and elements instead of LinearLayout (personal experience). I was able to rearrange the elements in a neater way compared to the linearlayout default way. 
+
 Spinner plays the role of constructing dropdown menus. In order for spinners to work, we need an adapter that takes in the list from the strings.xml and attach to the spinner. How the spinner will react depends on the method that comes after it (the onItemSelectedListener method). This method will have two default functions (onItemSelected and onNothingSelected) that specifies two main scenarios that could happen to a dropdown menu. I mainly focused on the first one because we only care about what language the user chooses so that we can send the information down the line to the translateText() function for more sophisticated processing such as API calling, and UI display.
 
 Authentication comes with 2 main variables: username and password (which is censored for privacy using input_type from the content_login.xml). The Authentication is one-to-one and straightforward with no extra salting or hashing to provide simplicity for the app.
