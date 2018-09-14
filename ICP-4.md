@@ -59,3 +59,14 @@ Google Android Tutorial and Resources
 Tutorial Source Code
 
 Youtube videos on how to create a dropdown menu for Android Studio
+
+# Bonus Content:
+
+Difference between the different layouts:
+LinearLayout allows you can align your objects/elements in a linear way (vertical or horizontal), rows or columns only
+
+RelativeLayout bases your view on the relationship/relative position between parents and children, provides a little more flexibility with drag and drop function.
+
+ConstraintLayout is a combination of LinearLayout and RelativeLayout because it has the relative positioning and also the layout_weight within each element.
+
+FrameLayout: stacking of child elements on top of another. Size is determined by the largest element.
