@@ -60,7 +60,7 @@ However, in order for these snippets of course, a lot of gradle syncing and debu
 Afterwards, my solution was to add an if statement to catch whether the variable mLastKnownLocation that was assigned by the FusedLocationProviderCLient is ever null. If it is, use the default location instead.
 
 # Video Demo:
-[Video Demo](https://github.com/benamreview/CS5551-Team7-1-ICP/blob/master/ICP-5/ICP%205.mp4)
+[![Video Demo](https://github.com/benamreview/CS5551-Team7-1-ICP/blob/master/ICP-5/Preview.PNG)](https://github.com/benamreview/CS5551-Team7-1-ICP/blob/master/ICP-5/ICP%205.mp4)
 # References:
 
 Google Android Tutorial and Resources
