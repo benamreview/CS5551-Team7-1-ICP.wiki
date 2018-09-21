@@ -57,7 +57,10 @@ A large portion of the code was provided from the Google Link in the reference s
 
 However, in order for these snippets of course, a lot of gradle syncing and debugging occurred to me during the process while trying to launch the tutorial app and also while trying to incorporate new changes from the reference to the existing project. There was an error from the reference that crashed the project many times before I figured it out as well. The error was that in the getDeviceLocation() method, the task that was returned from the FusedLocationProviderClient was successful, but it returned a null instance which will crash the program once the getLatitude() and getLongitude() are called due to a call/access to a null instance. This led to program crash on launch. 
 
-Afterwards, my solution was to add an if statement to catch whether the variable mLastKnownLocation that was assigned by the FusedLocationProviderCLient is ever null. If it is, use the default location instead
+Afterwards, my solution was to add an if statement to catch whether the variable mLastKnownLocation that was assigned by the FusedLocationProviderCLient is ever null. If it is, use the default location instead.
+
+# Video Demo:
+![](https://github.com/benamreview/CS5551-Team7-1-ICP/blob/master/ICP-5/ICP%205.mp4)
 # References:
 
 Google Android Tutorial and Resources
