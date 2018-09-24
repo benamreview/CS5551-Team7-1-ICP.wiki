@@ -3,7 +3,7 @@
 ### Name: Duy Hoang Ho Class ID: 16
 
 ### Partner Name: Rishita Chowdary Bobba Class ID: 4
-
+### Note: In order for this to work properly, please try to deploy it to a real Android Device and test it out! My emulators in Android Studio keeps showing Google Plex (which I did not set to) as its current location.
 # Objective:
 To build a basic Android application that integrates the Google Maps API to show the current location of the device along with a marker (whenever is clicked) that shows the Current Location along with positional information such as Latitude and Longitude.  
 # Approach:
